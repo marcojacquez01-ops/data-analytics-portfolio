@@ -1,0 +1,691 @@
+date,description,category,subcategory,amount,account,payment_method
+2026-01-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-01-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-01-01,Food delivery,Dining,Takeout,-50.43,Credit Card,Credit Card
+2026-01-01,General store,Shopping,Clothing,-26.66,Credit Card,Credit Card
+2026-01-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-01-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-01-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-01-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-01-04,Neighborhood Grocery,Groceries,Weekly Groceries,-69.36,Checking,Debit Card
+2026-01-04,Pharmacy,Healthcare,Pharmacy,-36.52,Credit Card,Credit Card
+2026-01-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-01-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-01-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-01-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-01-08,Electric utility,Utilities,Electricity,-120.80,Checking,Autopay
+2026-01-08,Warehouse Market,Groceries,Bulk Groceries,-95.13,Credit Card,Credit Card
+2026-01-08,Fuel station,Transportation,Fuel,-53.32,Checking,Debit Card
+2026-01-09,Gas utility,Utilities,Natural Gas,-89.72,Checking,Autopay
+2026-01-09,Fuel station,Transportation,Fuel,-54.89,Checking,Debit Card
+2026-01-10,Water utility,Utilities,Water,-49.47,Checking,Autopay
+2026-01-10,Food delivery,Dining,Takeout,-38.72,Credit Card,Credit Card
+2026-01-10,General store,Shopping,Personal Items,-52.41,Credit Card,Credit Card
+2026-01-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-01-11,Farmers Market,Groceries,Fresh Produce,-32.24,Checking,Debit Card
+2026-01-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-01-12,Food delivery,Dining,Takeout,-38.83,Credit Card,Credit Card
+2026-01-13,Neighborhood Grocery,Groceries,Weekly Groceries,-67.58,Checking,Debit Card
+2026-01-13,Family restaurant,Dining,Restaurants,-80.09,Credit Card,Credit Card
+2026-01-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-01-14,Pharmacy,Healthcare,Pharmacy,-29.10,Credit Card,Credit Card
+2026-01-14,General store,Shopping,Clothing,-35.13,Credit Card,Credit Card
+2026-01-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-01-15,Employer B payroll,Income,Salary - Earner 2,1830.96,Checking,Direct Deposit
+2026-01-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-01-15,Neighborhood Grocery,Groceries,Weekly Groceries,-55.57,Checking,Debit Card
+2026-01-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-01-16,Farmers Market,Groceries,Fresh Produce,-46.98,Checking,Debit Card
+2026-01-16,Coffee shop,Dining,Coffee,-14.67,Checking,Debit Card
+2026-01-16,Fuel station,Transportation,Fuel,-48.26,Checking,Debit Card
+2026-01-16,Pharmacy,Healthcare,Pharmacy,-41.53,Credit Card,Credit Card
+2026-01-17,Farmers Market,Groceries,Fresh Produce,-45.94,Checking,Debit Card
+2026-01-17,Food delivery,Dining,Takeout,-49.08,Credit Card,Credit Card
+2026-01-17,General store,Shopping,Personal Items,-59.92,Credit Card,Credit Card
+2026-01-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-01-18,Farmers Market,Groceries,Fresh Produce,-40.52,Checking,Debit Card
+2026-01-18,Farmers Market,Groceries,Fresh Produce,-51.06,Checking,Debit Card
+2026-01-18,Family outing,Entertainment,Family Activities,-35.04,Credit Card,Credit Card
+2026-01-19,Fuel station,Transportation,Fuel,-56.52,Checking,Debit Card
+2026-01-22,Family outing,Entertainment,Family Activities,-43.78,Credit Card,Credit Card
+2026-01-23,Coffee shop,Dining,Coffee,-13.16,Checking,Debit Card
+2026-01-23,Parking,Transportation,Parking,-16.89,Checking,Mobile Payment
+2026-01-25,Warehouse Market,Groceries,Bulk Groceries,-133.65,Credit Card,Credit Card
+2026-01-26,Warehouse Market,Groceries,Bulk Groceries,-113.82,Credit Card,Credit Card
+2026-01-26,Fuel station,Transportation,Fuel,-38.51,Checking,Debit Card
+2026-01-27,Fuel station,Transportation,Fuel,-38.98,Checking,Debit Card
+2026-01-28,Medical or dental visit,Healthcare,Medical Visits,-168.59,Checking,Debit Card
+2026-01-29,Coffee shop,Dining,Coffee,-10.91,Checking,Debit Card
+2026-01-30,Family outing,Entertainment,Family Activities,-63.38,Credit Card,Credit Card
+2026-01-31,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-01-31,Employer B payroll,Income,Salary - Earner 2,1850.13,Checking,Direct Deposit
+2026-01-31,Savings account interest,Income,Interest,11.07,Savings,Interest Credit
+2026-02-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-02-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-02-01,Family restaurant,Dining,Restaurants,-60.31,Credit Card,Credit Card
+2026-02-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-02-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-02-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-02-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-02-04,Warehouse Market,Groceries,Bulk Groceries,-104.73,Credit Card,Credit Card
+2026-02-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-02-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-02-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-02-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-02-08,Electric utility,Utilities,Electricity,-105.34,Checking,Autopay
+2026-02-09,Gas utility,Utilities,Natural Gas,-84.88,Checking,Autopay
+2026-02-09,Farmers Market,Groceries,Fresh Produce,-41.32,Checking,Debit Card
+2026-02-09,Farmers Market,Groceries,Fresh Produce,-52.58,Checking,Debit Card
+2026-02-10,Water utility,Utilities,Water,-63.43,Checking,Autopay
+2026-02-10,Pharmacy,Healthcare,Pharmacy,-17.53,Credit Card,Credit Card
+2026-02-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-02-11,Warehouse Market,Groceries,Bulk Groceries,-117.88,Credit Card,Credit Card
+2026-02-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-02-12,Coffee shop,Dining,Coffee,-7.55,Checking,Debit Card
+2026-02-13,General store,Shopping,Household Supplies,-25.71,Credit Card,Credit Card
+2026-02-13,General store,Shopping,Household Supplies,-69.39,Credit Card,Credit Card
+2026-02-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-02-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-02-15,Employer B payroll,Income,Salary - Earner 2,1857.78,Checking,Direct Deposit
+2026-02-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-02-15,Neighborhood Grocery,Groceries,Weekly Groceries,-89.47,Checking,Debit Card
+2026-02-15,Family restaurant,Dining,Restaurants,-81.24,Credit Card,Credit Card
+2026-02-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-02-16,Farmers Market,Groceries,Fresh Produce,-41.67,Checking,Debit Card
+2026-02-16,Farmers Market,Groceries,Fresh Produce,-53.50,Checking,Debit Card
+2026-02-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-02-18,Fuel station,Transportation,Fuel,-42.46,Checking,Debit Card
+2026-02-19,Parking,Transportation,Parking,-10.23,Checking,Mobile Payment
+2026-02-19,Family outing,Entertainment,Family Activities,-37.24,Credit Card,Credit Card
+2026-02-20,Family restaurant,Dining,Restaurants,-42.01,Credit Card,Credit Card
+2026-02-22,Fuel station,Transportation,Fuel,-49.66,Checking,Debit Card
+2026-02-22,Pharmacy,Healthcare,Pharmacy,-19.80,Credit Card,Credit Card
+2026-02-24,Fuel station,Transportation,Fuel,-56.75,Checking,Debit Card
+2026-02-25,Fuel station,Transportation,Fuel,-56.52,Checking,Debit Card
+2026-02-26,Warehouse Market,Groceries,Bulk Groceries,-116.71,Credit Card,Credit Card
+2026-02-26,Coffee shop,Dining,Coffee,-7.99,Checking,Debit Card
+2026-02-26,Family outing,Entertainment,Family Activities,-56.30,Credit Card,Credit Card
+2026-02-26,General store,Shopping,Clothing,-32.43,Credit Card,Credit Card
+2026-02-27,General store,Shopping,Household Supplies,-42.35,Credit Card,Credit Card
+2026-02-28,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-02-28,Employer B payroll,Income,Salary - Earner 2,1854.86,Checking,Direct Deposit
+2026-02-28,Savings account interest,Income,Interest,10.75,Savings,Interest Credit
+2026-02-28,Farmers Market,Groceries,Fresh Produce,-30.84,Checking,Debit Card
+2026-02-28,Neighborhood Grocery,Groceries,Weekly Groceries,-76.29,Checking,Debit Card
+2026-02-28,Coffee shop,Dining,Coffee,-14.36,Checking,Debit Card
+2026-02-28,Coffee shop,Dining,Coffee,-8.69,Checking,Debit Card
+2026-02-28,Fuel station,Transportation,Fuel,-47.84,Checking,Debit Card
+2026-02-28,Pharmacy,Healthcare,Pharmacy,-35.78,Credit Card,Credit Card
+2026-03-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-03-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-03-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-03-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-03-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-03-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-03-04,Fuel station,Transportation,Fuel,-48.55,Checking,Debit Card
+2026-03-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-03-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-03-05,Family restaurant,Dining,Restaurants,-69.05,Credit Card,Credit Card
+2026-03-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-03-06,Family restaurant,Dining,Restaurants,-69.76,Credit Card,Credit Card
+2026-03-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-03-07,Farmers Market,Groceries,Fresh Produce,-42.10,Checking,Debit Card
+2026-03-07,Fuel station,Transportation,Fuel,-42.63,Checking,Debit Card
+2026-03-08,Electric utility,Utilities,Electricity,-100.15,Checking,Autopay
+2026-03-08,Farmers Market,Groceries,Fresh Produce,-46.96,Checking,Debit Card
+2026-03-09,Gas utility,Utilities,Natural Gas,-63.43,Checking,Autopay
+2026-03-09,Family restaurant,Dining,Restaurants,-60.88,Credit Card,Credit Card
+2026-03-10,Water utility,Utilities,Water,-51.07,Checking,Autopay
+2026-03-10,Food delivery,Dining,Takeout,-30.62,Credit Card,Credit Card
+2026-03-10,Food delivery,Dining,Takeout,-39.03,Credit Card,Credit Card
+2026-03-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-03-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-03-13,Family restaurant,Dining,Restaurants,-52.28,Credit Card,Credit Card
+2026-03-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-03-14,Coffee shop,Dining,Coffee,-14.68,Checking,Debit Card
+2026-03-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-03-15,Employer B payroll,Income,Salary - Earner 2,1842.67,Checking,Direct Deposit
+2026-03-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-03-15,Neighborhood Grocery,Groceries,Weekly Groceries,-98.40,Checking,Debit Card
+2026-03-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-03-16,Neighborhood Grocery,Groceries,Weekly Groceries,-102.44,Checking,Debit Card
+2026-03-17,Fuel station,Transportation,Fuel,-47.64,Checking,Debit Card
+2026-03-17,Fuel station,Transportation,Fuel,-53.93,Checking,Debit Card
+2026-03-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-03-18,Neighborhood Grocery,Groceries,Weekly Groceries,-74.96,Checking,Debit Card
+2026-03-18,Pharmacy,Healthcare,Pharmacy,-38.50,Credit Card,Credit Card
+2026-03-19,Neighborhood Grocery,Groceries,Weekly Groceries,-80.98,Checking,Debit Card
+2026-03-19,General store,Shopping,Household Supplies,-39.74,Credit Card,Credit Card
+2026-03-20,Farmers Market,Groceries,Fresh Produce,-50.12,Checking,Debit Card
+2026-03-20,Warehouse Market,Groceries,Bulk Groceries,-111.82,Credit Card,Credit Card
+2026-03-20,General store,Shopping,Household Supplies,-60.80,Credit Card,Credit Card
+2026-03-21,Neighborhood Grocery,Groceries,Weekly Groceries,-101.07,Checking,Debit Card
+2026-03-21,Neighborhood Grocery,Groceries,Weekly Groceries,-82.24,Checking,Debit Card
+2026-03-21,Pharmacy,Healthcare,Pharmacy,-24.91,Credit Card,Credit Card
+2026-03-25,General store,Shopping,Personal Items,-53.40,Credit Card,Credit Card
+2026-03-26,Family restaurant,Dining,Restaurants,-79.72,Credit Card,Credit Card
+2026-03-27,Fuel station,Transportation,Fuel,-39.89,Checking,Debit Card
+2026-03-28,Medical or dental visit,Healthcare,Medical Visits,-130.78,Checking,Debit Card
+2026-03-28,Family outing,Entertainment,Family Activities,-31.27,Credit Card,Credit Card
+2026-03-31,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-03-31,Employer B payroll,Income,Salary - Earner 2,1863.48,Checking,Direct Deposit
+2026-03-31,Savings account interest,Income,Interest,8.15,Savings,Interest Credit
+2026-03-31,Parking,Transportation,Parking,-9.58,Checking,Mobile Payment
+2026-03-31,Family outing,Entertainment,Family Activities,-26.09,Credit Card,Credit Card
+2026-04-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-04-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-04-01,General store,Shopping,Clothing,-46.24,Credit Card,Credit Card
+2026-04-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-04-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-04-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-04-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-04-04,Neighborhood Grocery,Groceries,Weekly Groceries,-66.76,Checking,Debit Card
+2026-04-04,Warehouse Market,Groceries,Bulk Groceries,-99.69,Credit Card,Credit Card
+2026-04-04,Fuel station,Transportation,Fuel,-43.94,Checking,Debit Card
+2026-04-04,Family outing,Entertainment,Family Activities,-26.49,Credit Card,Credit Card
+2026-04-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-04-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-04-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-04-06,Family outing,Entertainment,Family Activities,-49.76,Credit Card,Credit Card
+2026-04-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-04-07,Coffee shop,Dining,Coffee,-11.94,Checking,Debit Card
+2026-04-08,Electric utility,Utilities,Electricity,-106.36,Checking,Autopay
+2026-04-08,General store,Shopping,Clothing,-63.83,Credit Card,Credit Card
+2026-04-09,Gas utility,Utilities,Natural Gas,-47.87,Checking,Autopay
+2026-04-09,Neighborhood Grocery,Groceries,Weekly Groceries,-67.81,Checking,Debit Card
+2026-04-10,Water utility,Utilities,Water,-48.43,Checking,Autopay
+2026-04-10,Neighborhood Grocery,Groceries,Weekly Groceries,-101.59,Checking,Debit Card
+2026-04-10,Fuel station,Transportation,Fuel,-51.91,Checking,Debit Card
+2026-04-10,Fuel station,Transportation,Fuel,-52.54,Checking,Debit Card
+2026-04-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-04-11,Farmers Market,Groceries,Fresh Produce,-36.92,Checking,Debit Card
+2026-04-11,Warehouse Market,Groceries,Bulk Groceries,-133.99,Credit Card,Credit Card
+2026-04-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-04-12,Coffee shop,Dining,Coffee,-14.61,Checking,Debit Card
+2026-04-12,General store,Shopping,Household Supplies,-45.76,Credit Card,Credit Card
+2026-04-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-04-14,Neighborhood Grocery,Groceries,Weekly Groceries,-98.32,Checking,Debit Card
+2026-04-14,Warehouse Market,Groceries,Bulk Groceries,-143.27,Credit Card,Credit Card
+2026-04-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-04-15,Employer B payroll,Income,Salary - Earner 2,1838.41,Checking,Direct Deposit
+2026-04-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-04-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-04-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-04-18,Pharmacy,Healthcare,Pharmacy,-16.68,Credit Card,Credit Card
+2026-04-19,Farmers Market,Groceries,Fresh Produce,-54.70,Checking,Debit Card
+2026-04-20,Auto service,Transportation,Car Maintenance,-143.33,Credit Card,Credit Card
+2026-04-21,Neighborhood Grocery,Groceries,Weekly Groceries,-86.50,Checking,Debit Card
+2026-04-21,Coffee shop,Dining,Coffee,-13.14,Checking,Debit Card
+2026-04-21,General store,Shopping,Personal Items,-73.67,Credit Card,Credit Card
+2026-04-22,Food delivery,Dining,Takeout,-51.35,Credit Card,Credit Card
+2026-04-24,Family restaurant,Dining,Restaurants,-72.18,Credit Card,Credit Card
+2026-04-25,Neighborhood Grocery,Groceries,Weekly Groceries,-72.81,Checking,Debit Card
+2026-04-25,Fuel station,Transportation,Fuel,-54.00,Checking,Debit Card
+2026-04-29,Pharmacy,Healthcare,Pharmacy,-15.61,Credit Card,Credit Card
+2026-04-30,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-04-30,Employer B payroll,Income,Salary - Earner 2,1852.79,Checking,Direct Deposit
+2026-04-30,Savings account interest,Income,Interest,8.61,Savings,Interest Credit
+2026-04-30,Family restaurant,Dining,Restaurants,-58.19,Credit Card,Credit Card
+2026-04-30,Coffee shop,Dining,Coffee,-8.52,Checking,Debit Card
+2026-04-30,Food delivery,Dining,Takeout,-49.50,Credit Card,Credit Card
+2026-04-30,Pharmacy,Healthcare,Pharmacy,-25.27,Credit Card,Credit Card
+2026-05-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-05-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-05-02,Warehouse Market,Groceries,Bulk Groceries,-127.89,Credit Card,Credit Card
+2026-05-02,Warehouse Market,Groceries,Bulk Groceries,-143.51,Credit Card,Credit Card
+2026-05-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-05-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-05-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-05-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-05-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-05-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-05-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-05-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-05-07,General store,Shopping,Personal Items,-67.49,Credit Card,Credit Card
+2026-05-08,Electric utility,Utilities,Electricity,-130.76,Checking,Autopay
+2026-05-08,Neighborhood Grocery,Groceries,Weekly Groceries,-56.17,Checking,Debit Card
+2026-05-09,Gas utility,Utilities,Natural Gas,-36.06,Checking,Autopay
+2026-05-09,Family outing,Entertainment,Family Activities,-30.52,Credit Card,Credit Card
+2026-05-10,Water utility,Utilities,Water,-55.83,Checking,Autopay
+2026-05-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-05-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-05-12,Coffee shop,Dining,Coffee,-15.51,Checking,Debit Card
+2026-05-12,Family outing,Entertainment,Family Activities,-46.87,Credit Card,Credit Card
+2026-05-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-05-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-05-15,Employer B payroll,Income,Salary - Earner 2,1858.13,Checking,Direct Deposit
+2026-05-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-05-15,Food delivery,Dining,Takeout,-44.11,Credit Card,Credit Card
+2026-05-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-05-16,Fuel station,Transportation,Fuel,-55.88,Checking,Debit Card
+2026-05-17,Farmers Market,Groceries,Fresh Produce,-48.86,Checking,Debit Card
+2026-05-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-05-18,Warehouse Market,Groceries,Bulk Groceries,-118.94,Credit Card,Credit Card
+2026-05-18,Neighborhood Grocery,Groceries,Weekly Groceries,-56.90,Checking,Debit Card
+2026-05-18,Family restaurant,Dining,Restaurants,-77.31,Credit Card,Credit Card
+2026-05-19,Farmers Market,Groceries,Fresh Produce,-32.24,Checking,Debit Card
+2026-05-19,Coffee shop,Dining,Coffee,-9.12,Checking,Debit Card
+2026-05-19,General store,Shopping,Personal Items,-40.34,Credit Card,Credit Card
+2026-05-21,Neighborhood Grocery,Groceries,Weekly Groceries,-103.91,Checking,Debit Card
+2026-05-21,Fuel station,Transportation,Fuel,-46.21,Checking,Debit Card
+2026-05-21,Pharmacy,Healthcare,Pharmacy,-20.18,Credit Card,Credit Card
+2026-05-23,Parking,Transportation,Parking,-14.94,Checking,Mobile Payment
+2026-05-24,Family outing,Entertainment,Family Activities,-29.03,Credit Card,Credit Card
+2026-05-26,Coffee shop,Dining,Coffee,-10.74,Checking,Debit Card
+2026-05-27,Farmers Market,Groceries,Fresh Produce,-36.63,Checking,Debit Card
+2026-05-28,Coffee shop,Dining,Coffee,-7.51,Checking,Debit Card
+2026-05-28,Food delivery,Dining,Takeout,-31.03,Credit Card,Credit Card
+2026-05-29,Warehouse Market,Groceries,Bulk Groceries,-107.75,Credit Card,Credit Card
+2026-05-29,Coffee shop,Dining,Coffee,-14.72,Checking,Debit Card
+2026-05-31,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-05-31,Employer B payroll,Income,Salary - Earner 2,1863.75,Checking,Direct Deposit
+2026-05-31,Savings account interest,Income,Interest,9.10,Savings,Interest Credit
+2026-05-31,Warehouse Market,Groceries,Bulk Groceries,-110.74,Credit Card,Credit Card
+2026-05-31,Fuel station,Transportation,Fuel,-45.09,Checking,Debit Card
+2026-05-31,Fuel station,Transportation,Fuel,-54.70,Checking,Debit Card
+2026-05-31,General store,Shopping,Household Supplies,-44.66,Credit Card,Credit Card
+2026-06-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-06-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-06-01,Farmers Market,Groceries,Fresh Produce,-51.18,Checking,Debit Card
+2026-06-01,Family restaurant,Dining,Restaurants,-79.92,Credit Card,Credit Card
+2026-06-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-06-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-06-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-06-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-06-03,Food delivery,Dining,Takeout,-36.04,Credit Card,Credit Card
+2026-06-03,Medical or dental visit,Healthcare,Medical Visits,-84.14,Checking,Debit Card
+2026-06-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-06-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-06-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-06-06,General store,Shopping,Clothing,-34.82,Credit Card,Credit Card
+2026-06-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-06-07,Warehouse Market,Groceries,Bulk Groceries,-143.81,Credit Card,Credit Card
+2026-06-08,Electric utility,Utilities,Electricity,-189.19,Checking,Autopay
+2026-06-08,Coffee shop,Dining,Coffee,-7.27,Checking,Debit Card
+2026-06-08,Pharmacy,Healthcare,Pharmacy,-39.86,Credit Card,Credit Card
+2026-06-09,Gas utility,Utilities,Natural Gas,-31.95,Checking,Autopay
+2026-06-10,Water utility,Utilities,Water,-47.10,Checking,Autopay
+2026-06-10,Warehouse Market,Groceries,Bulk Groceries,-97.08,Credit Card,Credit Card
+2026-06-10,Farmers Market,Groceries,Fresh Produce,-38.93,Checking,Debit Card
+2026-06-10,Fuel station,Transportation,Fuel,-50.95,Checking,Debit Card
+2026-06-10,Family outing,Entertainment,Family Activities,-35.61,Credit Card,Credit Card
+2026-06-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-06-11,Family restaurant,Dining,Restaurants,-64.26,Credit Card,Credit Card
+2026-06-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-06-12,Fuel station,Transportation,Fuel,-47.49,Checking,Debit Card
+2026-06-13,Farmers Market,Groceries,Fresh Produce,-38.34,Checking,Debit Card
+2026-06-13,Fuel station,Transportation,Fuel,-43.25,Checking,Debit Card
+2026-06-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-06-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-06-15,Employer B payroll,Income,Salary - Earner 2,1851.95,Checking,Direct Deposit
+2026-06-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-06-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-06-16,Farmers Market,Groceries,Fresh Produce,-53.48,Checking,Debit Card
+2026-06-16,Fuel station,Transportation,Fuel,-40.15,Checking,Debit Card
+2026-06-16,Parking,Transportation,Parking,-10.06,Checking,Mobile Payment
+2026-06-17,General store,Shopping,Clothing,-53.08,Credit Card,Credit Card
+2026-06-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-06-18,Family restaurant,Dining,Restaurants,-46.94,Credit Card,Credit Card
+2026-06-22,Farmers Market,Groceries,Fresh Produce,-49.68,Checking,Debit Card
+2026-06-22,Coffee shop,Dining,Coffee,-14.82,Checking,Debit Card
+2026-06-22,Pharmacy,Healthcare,Pharmacy,-39.46,Credit Card,Credit Card
+2026-06-22,Family outing,Entertainment,Family Activities,-34.04,Credit Card,Credit Card
+2026-06-24,Family restaurant,Dining,Restaurants,-63.23,Credit Card,Credit Card
+2026-06-25,Coffee shop,Dining,Coffee,-6.02,Checking,Debit Card
+2026-06-26,Warehouse Market,Groceries,Bulk Groceries,-133.62,Credit Card,Credit Card
+2026-06-26,Family outing,Entertainment,Family Activities,-44.79,Credit Card,Credit Card
+2026-06-27,Fuel station,Transportation,Fuel,-52.53,Checking,Debit Card
+2026-06-28,General store,Shopping,Personal Items,-49.66,Credit Card,Credit Card
+2026-06-29,Neighborhood Grocery,Groceries,Weekly Groceries,-69.65,Checking,Debit Card
+2026-06-30,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-06-30,Employer B payroll,Income,Salary - Earner 2,1873.55,Checking,Direct Deposit
+2026-06-30,Savings account interest,Income,Interest,12.87,Savings,Interest Credit
+2026-06-30,Pharmacy,Healthcare,Pharmacy,-32.56,Credit Card,Credit Card
+2026-06-30,General store,Shopping,Clothing,-69.91,Credit Card,Credit Card
+2026-07-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-07-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-07-01,Pharmacy,Healthcare,Pharmacy,-38.39,Credit Card,Credit Card
+2026-07-01,Family outing,Entertainment,Family Activities,-64.30,Credit Card,Credit Card
+2026-07-02,Food delivery,Dining,Takeout,-52.69,Credit Card,Credit Card
+2026-07-02,Fuel station,Transportation,Fuel,-53.15,Checking,Debit Card
+2026-07-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-07-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-07-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-07-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-07-03,Family outing,Entertainment,Family Activities,-47.23,Credit Card,Credit Card
+2026-07-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-07-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-07-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-07-06,Coffee shop,Dining,Coffee,-6.11,Checking,Debit Card
+2026-07-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-07-07,Warehouse Market,Groceries,Bulk Groceries,-102.72,Credit Card,Credit Card
+2026-07-07,Family outing,Entertainment,Family Activities,-46.56,Credit Card,Credit Card
+2026-07-08,Electric utility,Utilities,Electricity,-222.79,Checking,Autopay
+2026-07-08,General store,Shopping,Clothing,-72.15,Credit Card,Credit Card
+2026-07-09,Gas utility,Utilities,Natural Gas,-29.37,Checking,Autopay
+2026-07-09,Warehouse Market,Groceries,Bulk Groceries,-102.27,Credit Card,Credit Card
+2026-07-09,Farmers Market,Groceries,Fresh Produce,-35.86,Checking,Debit Card
+2026-07-10,Water utility,Utilities,Water,-61.63,Checking,Autopay
+2026-07-10,Warehouse Market,Groceries,Bulk Groceries,-123.72,Credit Card,Credit Card
+2026-07-10,General store,Shopping,Personal Items,-29.21,Credit Card,Credit Card
+2026-07-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-07-11,Neighborhood Grocery,Groceries,Weekly Groceries,-68.32,Checking,Debit Card
+2026-07-11,Warehouse Market,Groceries,Bulk Groceries,-99.75,Credit Card,Credit Card
+2026-07-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-07-13,Farmers Market,Groceries,Fresh Produce,-39.99,Checking,Debit Card
+2026-07-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-07-14,Neighborhood Grocery,Groceries,Weekly Groceries,-68.38,Checking,Debit Card
+2026-07-14,Family restaurant,Dining,Restaurants,-55.85,Credit Card,Credit Card
+2026-07-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-07-15,Employer B payroll,Income,Salary - Earner 2,1848.15,Checking,Direct Deposit
+2026-07-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-07-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-07-16,Fuel station,Transportation,Fuel,-55.03,Checking,Debit Card
+2026-07-16,Fuel station,Transportation,Fuel,-44.77,Checking,Debit Card
+2026-07-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-07-18,Neighborhood Grocery,Groceries,Weekly Groceries,-93.62,Checking,Debit Card
+2026-07-19,Farmers Market,Groceries,Fresh Produce,-46.42,Checking,Debit Card
+2026-07-19,Food delivery,Dining,Takeout,-44.33,Credit Card,Credit Card
+2026-07-20,Family outing,Entertainment,Family Activities,-50.21,Credit Card,Credit Card
+2026-07-20,General store,Shopping,Household Supplies,-58.66,Credit Card,Credit Card
+2026-07-21,Fuel station,Transportation,Fuel,-40.42,Checking,Debit Card
+2026-07-23,Farmers Market,Groceries,Fresh Produce,-38.23,Checking,Debit Card
+2026-07-23,Coffee shop,Dining,Coffee,-8.52,Checking,Debit Card
+2026-07-25,Coffee shop,Dining,Coffee,-11.46,Checking,Debit Card
+2026-07-26,Pharmacy,Healthcare,Pharmacy,-28.71,Credit Card,Credit Card
+2026-07-27,Fuel station,Transportation,Fuel,-53.56,Checking,Debit Card
+2026-07-28,Coffee shop,Dining,Coffee,-12.33,Checking,Debit Card
+2026-07-28,Parking,Transportation,Parking,-24.01,Checking,Mobile Payment
+2026-07-31,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-07-31,Employer B payroll,Income,Salary - Earner 2,1868.27,Checking,Direct Deposit
+2026-07-31,Savings account interest,Income,Interest,13.52,Savings,Interest Credit
+2026-08-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-08-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-08-01,Neighborhood Grocery,Groceries,Weekly Groceries,-79.03,Checking,Debit Card
+2026-08-02,Warehouse Market,Groceries,Bulk Groceries,-127.18,Credit Card,Credit Card
+2026-08-02,Coffee shop,Dining,Coffee,-14.15,Checking,Debit Card
+2026-08-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-08-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-08-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-08-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-08-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-08-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-08-05,School supplies,Shopping,Back to School,-167.57,Credit Card,Credit Card
+2026-08-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-08-06,Food delivery,Dining,Takeout,-27.34,Credit Card,Credit Card
+2026-08-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-08-07,Warehouse Market,Groceries,Bulk Groceries,-113.38,Credit Card,Credit Card
+2026-08-07,Parking,Transportation,Parking,-8.49,Checking,Mobile Payment
+2026-08-07,Pharmacy,Healthcare,Pharmacy,-27.87,Credit Card,Credit Card
+2026-08-07,General store,Shopping,Personal Items,-32.60,Credit Card,Credit Card
+2026-08-08,Electric utility,Utilities,Electricity,-194.47,Checking,Autopay
+2026-08-09,Gas utility,Utilities,Natural Gas,-28.02,Checking,Autopay
+2026-08-09,Warehouse Market,Groceries,Bulk Groceries,-136.83,Credit Card,Credit Card
+2026-08-09,School clothes and shoes,Shopping,Back to School,-238.79,Credit Card,Credit Card
+2026-08-10,Water utility,Utilities,Water,-63.78,Checking,Autopay
+2026-08-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-08-11,Warehouse Market,Groceries,Bulk Groceries,-125.33,Credit Card,Credit Card
+2026-08-11,Food delivery,Dining,Takeout,-44.82,Credit Card,Credit Card
+2026-08-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-08-12,General store,Shopping,Clothing,-74.86,Credit Card,Credit Card
+2026-08-12,Backpacks and lunch boxes,Shopping,Back to School,-99.15,Credit Card,Credit Card
+2026-08-13,Coffee shop,Dining,Coffee,-9.04,Checking,Debit Card
+2026-08-13,Fuel station,Transportation,Fuel,-50.61,Checking,Debit Card
+2026-08-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-08-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-08-15,Employer B payroll,Income,Salary - Earner 2,1845.85,Checking,Direct Deposit
+2026-08-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-08-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-08-16,Warehouse Market,Groceries,Bulk Groceries,-139.16,Credit Card,Credit Card
+2026-08-16,Food delivery,Dining,Takeout,-43.49,Credit Card,Credit Card
+2026-08-17,Coffee shop,Dining,Coffee,-12.82,Checking,Debit Card
+2026-08-17,Coffee shop,Dining,Coffee,-11.96,Checking,Debit Card
+2026-08-17,Fuel station,Transportation,Fuel,-48.41,Checking,Debit Card
+2026-08-17,Family outing,Entertainment,Family Activities,-33.45,Credit Card,Credit Card
+2026-08-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-08-18,Neighborhood Grocery,Groceries,Weekly Groceries,-91.71,Checking,Debit Card
+2026-08-18,General store,Shopping,Household Supplies,-58.92,Credit Card,Credit Card
+2026-08-18,General store,Shopping,Clothing,-55.76,Credit Card,Credit Card
+2026-08-22,Farmers Market,Groceries,Fresh Produce,-38.53,Checking,Debit Card
+2026-08-24,Family restaurant,Dining,Restaurants,-72.49,Credit Card,Credit Card
+2026-08-25,Fuel station,Transportation,Fuel,-43.15,Checking,Debit Card
+2026-08-28,Fuel station,Transportation,Fuel,-53.96,Checking,Debit Card
+2026-08-28,Family outing,Entertainment,Family Activities,-35.83,Credit Card,Credit Card
+2026-08-30,Fuel station,Transportation,Fuel,-50.19,Checking,Debit Card
+2026-08-31,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-08-31,Employer B payroll,Income,Salary - Earner 2,1851.09,Checking,Direct Deposit
+2026-08-31,Savings account interest,Income,Interest,11.53,Savings,Interest Credit
+2026-08-31,Neighborhood Grocery,Groceries,Weekly Groceries,-100.52,Checking,Debit Card
+2026-08-31,Fuel station,Transportation,Fuel,-57.21,Checking,Debit Card
+2026-09-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-09-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-09-01,General store,Shopping,Clothing,-52.35,Credit Card,Credit Card
+2026-09-02,Coffee shop,Dining,Coffee,-10.71,Checking,Debit Card
+2026-09-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-09-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-09-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-09-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-09-04,Family restaurant,Dining,Restaurants,-55.89,Credit Card,Credit Card
+2026-09-04,Family outing,Entertainment,Family Activities,-55.24,Credit Card,Credit Card
+2026-09-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-09-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-09-05,Neighborhood Grocery,Groceries,Weekly Groceries,-68.38,Checking,Debit Card
+2026-09-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-09-06,Warehouse Market,Groceries,Bulk Groceries,-104.33,Credit Card,Credit Card
+2026-09-06,General store,Shopping,Household Supplies,-35.18,Credit Card,Credit Card
+2026-09-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-09-07,Fuel station,Transportation,Fuel,-45.45,Checking,Debit Card
+2026-09-07,General store,Shopping,Clothing,-69.97,Credit Card,Credit Card
+2026-09-08,Electric utility,Utilities,Electricity,-154.86,Checking,Autopay
+2026-09-08,Family restaurant,Dining,Restaurants,-69.77,Credit Card,Credit Card
+2026-09-09,Gas utility,Utilities,Natural Gas,-35.82,Checking,Autopay
+2026-09-10,Water utility,Utilities,Water,-45.69,Checking,Autopay
+2026-09-10,Neighborhood Grocery,Groceries,Weekly Groceries,-66.05,Checking,Debit Card
+2026-09-10,Parking,Transportation,Parking,-18.70,Checking,Mobile Payment
+2026-09-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-09-11,Food delivery,Dining,Takeout,-47.70,Credit Card,Credit Card
+2026-09-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-09-12,Family outing,Entertainment,Family Activities,-53.59,Credit Card,Credit Card
+2026-09-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-09-14,Neighborhood Grocery,Groceries,Weekly Groceries,-87.06,Checking,Debit Card
+2026-09-14,Family restaurant,Dining,Restaurants,-69.85,Credit Card,Credit Card
+2026-09-14,Fuel station,Transportation,Fuel,-52.42,Checking,Debit Card
+2026-09-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-09-15,Employer B payroll,Income,Salary - Earner 2,1831.56,Checking,Direct Deposit
+2026-09-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-09-15,Fuel station,Transportation,Fuel,-55.12,Checking,Debit Card
+2026-09-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-09-17,Family restaurant,Dining,Restaurants,-48.61,Credit Card,Credit Card
+2026-09-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-09-18,Fuel station,Transportation,Fuel,-57.84,Checking,Debit Card
+2026-09-20,Pharmacy,Healthcare,Pharmacy,-29.45,Credit Card,Credit Card
+2026-09-22,Warehouse Market,Groceries,Bulk Groceries,-132.36,Credit Card,Credit Card
+2026-09-23,Farmers Market,Groceries,Fresh Produce,-38.92,Checking,Debit Card
+2026-09-23,Coffee shop,Dining,Coffee,-14.13,Checking,Debit Card
+2026-09-23,Fuel station,Transportation,Fuel,-42.18,Checking,Debit Card
+2026-09-25,Neighborhood Grocery,Groceries,Weekly Groceries,-64.28,Checking,Debit Card
+2026-09-27,Family restaurant,Dining,Restaurants,-77.88,Credit Card,Credit Card
+2026-09-29,Warehouse Market,Groceries,Bulk Groceries,-122.14,Credit Card,Credit Card
+2026-09-29,Neighborhood Grocery,Groceries,Weekly Groceries,-71.23,Checking,Debit Card
+2026-09-29,Medical or dental visit,Healthcare,Medical Visits,-133.82,Checking,Debit Card
+2026-09-30,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-09-30,Employer B payroll,Income,Salary - Earner 2,1865.79,Checking,Direct Deposit
+2026-09-30,Savings account interest,Income,Interest,11.94,Savings,Interest Credit
+2026-09-30,Warehouse Market,Groceries,Bulk Groceries,-122.30,Credit Card,Credit Card
+2026-09-30,Pharmacy,Healthcare,Pharmacy,-43.44,Credit Card,Credit Card
+2026-10-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-10-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-10-02,Fuel station,Transportation,Fuel,-52.98,Checking,Debit Card
+2026-10-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-10-02,General store,Shopping,Clothing,-49.45,Credit Card,Credit Card
+2026-10-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-10-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-10-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-10-03,Fuel station,Transportation,Fuel,-41.36,Checking,Debit Card
+2026-10-03,Fuel station,Transportation,Fuel,-53.05,Checking,Debit Card
+2026-10-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-10-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-10-05,Food delivery,Dining,Takeout,-25.80,Credit Card,Credit Card
+2026-10-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-10-06,General store,Shopping,Personal Items,-46.93,Credit Card,Credit Card
+2026-10-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-10-08,Electric utility,Utilities,Electricity,-116.11,Checking,Autopay
+2026-10-08,Family outing,Entertainment,Family Activities,-45.56,Credit Card,Credit Card
+2026-10-09,Gas utility,Utilities,Natural Gas,-51.67,Checking,Autopay
+2026-10-10,Water utility,Utilities,Water,-52.97,Checking,Autopay
+2026-10-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-10-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-10-12,Neighborhood Grocery,Groceries,Weekly Groceries,-77.80,Checking,Debit Card
+2026-10-13,Family restaurant,Dining,Restaurants,-75.96,Credit Card,Credit Card
+2026-10-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-10-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-10-15,Employer B payroll,Income,Salary - Earner 2,1832.24,Checking,Direct Deposit
+2026-10-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-10-15,Farmers Market,Groceries,Fresh Produce,-52.17,Checking,Debit Card
+2026-10-15,Warehouse Market,Groceries,Bulk Groceries,-112.30,Credit Card,Credit Card
+2026-10-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-10-16,Warehouse Market,Groceries,Bulk Groceries,-144.24,Credit Card,Credit Card
+2026-10-16,General store,Shopping,Clothing,-51.50,Credit Card,Credit Card
+2026-10-17,Fuel station,Transportation,Fuel,-40.39,Checking,Debit Card
+2026-10-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-10-18,Food delivery,Dining,Takeout,-25.66,Credit Card,Credit Card
+2026-10-19,Family restaurant,Dining,Restaurants,-41.88,Credit Card,Credit Card
+2026-10-19,General store,Shopping,Household Supplies,-48.82,Credit Card,Credit Card
+2026-10-20,Auto service,Transportation,Car Maintenance,-187.11,Credit Card,Credit Card
+2026-10-21,Farmers Market,Groceries,Fresh Produce,-44.83,Checking,Debit Card
+2026-10-22,Farmers Market,Groceries,Fresh Produce,-44.00,Checking,Debit Card
+2026-10-23,Pharmacy,Healthcare,Pharmacy,-19.60,Credit Card,Credit Card
+2026-10-23,Family outing,Entertainment,Family Activities,-60.87,Credit Card,Credit Card
+2026-10-23,Family outing,Entertainment,Family Activities,-34.70,Credit Card,Credit Card
+2026-10-26,Neighborhood Grocery,Groceries,Weekly Groceries,-62.20,Checking,Debit Card
+2026-10-27,Farmers Market,Groceries,Fresh Produce,-43.26,Checking,Debit Card
+2026-10-27,Neighborhood Grocery,Groceries,Weekly Groceries,-68.81,Checking,Debit Card
+2026-10-28,Fuel station,Transportation,Fuel,-43.10,Checking,Debit Card
+2026-10-30,Coffee shop,Dining,Coffee,-10.52,Checking,Debit Card
+2026-10-31,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-10-31,Employer B payroll,Income,Salary - Earner 2,1869.79,Checking,Direct Deposit
+2026-10-31,Savings account interest,Income,Interest,11.81,Savings,Interest Credit
+2026-10-31,Warehouse Market,Groceries,Bulk Groceries,-129.10,Credit Card,Credit Card
+2026-10-31,Coffee shop,Dining,Coffee,-10.57,Checking,Debit Card
+2026-10-31,Pharmacy,Healthcare,Pharmacy,-29.12,Credit Card,Credit Card
+2026-11-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-11-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-11-01,Parking,Transportation,Parking,-12.88,Checking,Mobile Payment
+2026-11-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-11-02,Pharmacy,Healthcare,Pharmacy,-29.14,Credit Card,Credit Card
+2026-11-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-11-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-11-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-11-03,Warehouse Market,Groceries,Bulk Groceries,-107.77,Credit Card,Credit Card
+2026-11-03,Fuel station,Transportation,Fuel,-41.37,Checking,Debit Card
+2026-11-03,Fuel station,Transportation,Fuel,-43.58,Checking,Debit Card
+2026-11-03,General store,Shopping,Clothing,-37.11,Credit Card,Credit Card
+2026-11-04,Farmers Market,Groceries,Fresh Produce,-44.07,Checking,Debit Card
+2026-11-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-11-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-11-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-11-06,Medical or dental visit,Healthcare,Medical Visits,-112.85,Checking,Debit Card
+2026-11-06,General store,Shopping,Household Supplies,-36.84,Credit Card,Credit Card
+2026-11-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-11-07,Neighborhood Grocery,Groceries,Weekly Groceries,-57.56,Checking,Debit Card
+2026-11-08,Electric utility,Utilities,Electricity,-105.43,Checking,Autopay
+2026-11-09,Gas utility,Utilities,Natural Gas,-72.79,Checking,Autopay
+2026-11-09,Warehouse Market,Groceries,Bulk Groceries,-133.35,Credit Card,Credit Card
+2026-11-09,Pharmacy,Healthcare,Pharmacy,-17.14,Credit Card,Credit Card
+2026-11-10,Water utility,Utilities,Water,-50.89,Checking,Autopay
+2026-11-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-11-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-11-13,Warehouse Market,Groceries,Bulk Groceries,-143.82,Credit Card,Credit Card
+2026-11-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-11-14,General store,Shopping,Household Supplies,-44.29,Credit Card,Credit Card
+2026-11-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-11-15,Employer B payroll,Income,Salary - Earner 2,1849.95,Checking,Direct Deposit
+2026-11-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-11-15,Neighborhood Grocery,Groceries,Weekly Groceries,-75.27,Checking,Debit Card
+2026-11-15,Coffee shop,Dining,Coffee,-14.41,Checking,Debit Card
+2026-11-15,General store,Shopping,Household Supplies,-58.74,Credit Card,Credit Card
+2026-11-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-11-16,Fuel station,Transportation,Fuel,-38.94,Checking,Debit Card
+2026-11-16,Family outing,Entertainment,Family Activities,-57.81,Credit Card,Credit Card
+2026-11-17,Neighborhood Grocery,Groceries,Weekly Groceries,-68.32,Checking,Debit Card
+2026-11-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-11-18,Coffee shop,Dining,Coffee,-7.16,Checking,Debit Card
+2026-11-18,Food delivery,Dining,Takeout,-45.01,Credit Card,Credit Card
+2026-11-18,Family outing,Entertainment,Family Activities,-39.08,Credit Card,Credit Card
+2026-11-19,Farmers Market,Groceries,Fresh Produce,-30.66,Checking,Debit Card
+2026-11-19,Neighborhood Grocery,Groceries,Weekly Groceries,-58.80,Checking,Debit Card
+2026-11-21,Coffee shop,Dining,Coffee,-15.34,Checking,Debit Card
+2026-11-21,Fuel station,Transportation,Fuel,-51.02,Checking,Debit Card
+2026-11-23,Family restaurant,Dining,Restaurants,-77.90,Credit Card,Credit Card
+2026-11-23,Pharmacy,Healthcare,Pharmacy,-36.83,Credit Card,Credit Card
+2026-11-24,Thanksgiving groceries,Groceries,Holiday Groceries,-157.96,Credit Card,Credit Card
+2026-11-26,Neighborhood Grocery,Groceries,Weekly Groceries,-60.28,Checking,Debit Card
+2026-11-27,Holiday sale shopping,Shopping,Holiday Gifts,-200.48,Credit Card,Credit Card
+2026-11-28,Farmers Market,Groceries,Fresh Produce,-43.00,Checking,Debit Card
+2026-11-30,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-11-30,Employer B payroll,Income,Salary - Earner 2,1835.93,Checking,Direct Deposit
+2026-11-30,Savings account interest,Income,Interest,12.38,Savings,Interest Credit
+2026-11-30,Food delivery,Dining,Takeout,-51.48,Credit Card,Credit Card
+2026-12-01,Apartment rent,Housing,Rent,-1750.00,Checking,Autopay
+2026-12-01,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-12-01,Farmers Market,Groceries,Fresh Produce,-46.26,Checking,Debit Card
+2026-12-01,Fuel station,Transportation,Fuel,-50.26,Checking,Debit Card
+2026-12-02,Transit pass,Transportation,Public Transit,-45.00,Checking,Autopay
+2026-12-02,Winter decorations,Shopping,Holiday Decorations,-66.13,Credit Card,Credit Card
+2026-12-03,Auto insurance,Insurance,Auto Insurance,-145.00,Checking,Autopay
+2026-12-03,Health insurance premium,Insurance,Health Insurance,-390.00,Checking,Autopay
+2026-12-03,Renters insurance,Insurance,Renters Insurance,-20.00,Checking,Autopay
+2026-12-03,Warehouse Market,Groceries,Bulk Groceries,-132.13,Credit Card,Credit Card
+2026-12-04,Neighborhood Grocery,Groceries,Weekly Groceries,-73.86,Checking,Debit Card
+2026-12-05,Streaming video,Subscriptions,Video Streaming,-17.99,Credit Card,Autopay
+2026-12-05,Car loan payment,Debt Payment,Car Loan,-400.00,Checking,Autopay
+2026-12-06,Student loan payment,Debt Payment,Student Loan,-250.00,Checking,Autopay
+2026-12-06,Holiday gifts,Shopping,Holiday Gifts,-169.87,Credit Card,Credit Card
+2026-12-07,Music streaming,Subscriptions,Music Streaming,-16.99,Credit Card,Autopay
+2026-12-08,Electric utility,Utilities,Electricity,-114.44,Checking,Autopay
+2026-12-08,Family restaurant,Dining,Restaurants,-69.90,Credit Card,Credit Card
+2026-12-08,Pharmacy,Healthcare,Pharmacy,-39.96,Credit Card,Credit Card
+2026-12-09,Gas utility,Utilities,Natural Gas,-84.86,Checking,Autopay
+2026-12-10,Water utility,Utilities,Water,-51.89,Checking,Autopay
+2026-12-10,Fuel station,Transportation,Fuel,-40.95,Checking,Debit Card
+2026-12-11,Cloud storage,Subscriptions,Cloud Storage,-9.99,Credit Card,Autopay
+2026-12-11,Family restaurant,Dining,Restaurants,-81.41,Credit Card,Credit Card
+2026-12-12,Home internet,Utilities,Internet,-65.00,Checking,Autopay
+2026-12-13,Family outing,Entertainment,Family Activities,-63.13,Credit Card,Credit Card
+2026-12-13,Holiday gifts,Shopping,Holiday Gifts,-237.87,Credit Card,Credit Card
+2026-12-14,Mobile phone plan,Utilities,Phone,-110.00,Checking,Autopay
+2026-12-15,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-12-15,Employer B payroll,Income,Salary - Earner 2,1841.85,Checking,Direct Deposit
+2026-12-15,After-school care,Childcare,After-School Care,-450.00,Checking,Autopay
+2026-12-15,Fuel station,Transportation,Fuel,-50.17,Checking,Debit Card
+2026-12-15,Family outing,Entertainment,Family Activities,-55.77,Credit Card,Credit Card
+2026-12-15,General store,Shopping,Clothing,-61.98,Credit Card,Credit Card
+2026-12-16,Transfer to emergency fund,Savings,Emergency Fund,-1000.00,Checking,Internal Transfer
+2026-12-16,Farmers Market,Groceries,Fresh Produce,-45.73,Checking,Debit Card
+2026-12-16,Coffee shop,Dining,Coffee,-7.13,Checking,Debit Card
+2026-12-16,General store,Shopping,Clothing,-39.82,Credit Card,Credit Card
+2026-12-18,Fitness membership,Subscriptions,Fitness,-29.99,Credit Card,Autopay
+2026-12-18,Warehouse Market,Groceries,Bulk Groceries,-100.77,Credit Card,Credit Card
+2026-12-18,Coffee shop,Dining,Coffee,-6.10,Checking,Debit Card
+2026-12-18,General store,Shopping,Personal Items,-26.53,Credit Card,Credit Card
+2026-12-19,Farmers Market,Groceries,Fresh Produce,-38.47,Checking,Debit Card
+2026-12-19,Coffee shop,Dining,Coffee,-7.80,Checking,Debit Card
+2026-12-19,Pharmacy,Healthcare,Pharmacy,-18.64,Credit Card,Credit Card
+2026-12-20,Food delivery,Dining,Takeout,-45.26,Credit Card,Credit Card
+2026-12-20,Family restaurant,Dining,Restaurants,-82.95,Credit Card,Credit Card
+2026-12-20,Holiday gifts,Shopping,Holiday Gifts,-239.76,Credit Card,Credit Card
+2026-12-21,Pharmacy,Healthcare,Pharmacy,-15.15,Credit Card,Credit Card
+2026-12-22,Holiday groceries,Groceries,Holiday Groceries,-185.60,Credit Card,Credit Card
+2026-12-23,Family restaurant,Dining,Restaurants,-60.62,Credit Card,Credit Card
+2026-12-25,Farmers Market,Groceries,Fresh Produce,-36.08,Checking,Debit Card
+2026-12-26,Farmers Market,Groceries,Fresh Produce,-38.06,Checking,Debit Card
+2026-12-26,Family outing,Entertainment,Family Activities,-27.73,Credit Card,Credit Card
+2026-12-27,Neighborhood Grocery,Groceries,Weekly Groceries,-73.98,Checking,Debit Card
+2026-12-27,General store,Shopping,Clothing,-33.41,Credit Card,Credit Card
+2026-12-28,Warehouse Market,Groceries,Bulk Groceries,-129.67,Credit Card,Credit Card
+2026-12-31,Employer A payroll,Income,Salary - Earner 1,2400.00,Checking,Direct Deposit
+2026-12-31,Employer B payroll,Income,Salary - Earner 2,1838.95,Checking,Direct Deposit
+2026-12-31,Savings account interest,Income,Interest,11.88,Savings,Interest Credit
+2026-12-31,Neighborhood Grocery,Groceries,Weekly Groceries,-83.34,Checking,Debit Card
+2026-12-31,Fuel station,Transportation,Fuel,-43.04,Checking,Debit Card
+2026-12-31,Parking,Transportation,Parking,-10.56,Checking,Mobile Payment

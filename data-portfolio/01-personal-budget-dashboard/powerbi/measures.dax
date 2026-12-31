@@ -1,0 +1,124 @@
+// 01 Personal Budget Dashboard - 10 DAX measures
+// All data is synthetic for January-December 2026.
+// Create one measure at a time in Power BI Desktop.
+// Expenses exclude Income and Savings transfers.
+// Use whole months when comparing spending with the budget.
+
+// 1. Total Income
+// Format: Currency (USD), 2 decimal places
+Total Income =
+CALCULATE (
+    SUM ( transactions[amount] ),
+    KEEPFILTERS ( transactions[category] = "Income" )
+)
+
+// 2. Total Expenses
+// Format: Currency (USD), 2 decimal places
+// Display expenses as positive dollars.
+Total Expenses =
+VAR ExpenseAmount =
+    CALCULATE (
+        SUM ( transactions[amount] ),
+        KEEPFILTERS (
+            NOT ( transactions[category] IN { "Income", "Savings" } )
+        )
+    )
+RETURN
+    IF ( ISBLANK ( ExpenseAmount ), BLANK (), -ExpenseAmount )
+
+// 3. Net Savings
+// Format: Currency (USD), 2 decimal places
+// Includes savings transfers and unassigned cash.
+Net Savings =
+IF (
+    ISBLANK ( [Total Income] ) && ISBLANK ( [Total Expenses] ),
+    BLANK (),
+    COALESCE ( [Total Income], 0 ) - COALESCE ( [Total Expenses], 0 )
+)
+
+// 4. Savings Rate %
+// Format: Percentage, 1 decimal place
+// Viewing a single expense category makes this measure less meaningful.
+Savings Rate % =
+DIVIDE ( [Net Savings], [Total Income] )
+
+// 5. Total Budget
+// Format: Currency (USD), 2 decimal places
+// Counts every visible calendar month as a full month.
+// Budget data does not have an account or payment method.
+Total Budget =
+VAR MonthCount = DISTINCTCOUNT ( 'Date'[Month Start] )
+VAR MonthlyBudget =
+    CALCULATE (
+        SUM ( budget_targets[monthly_target] ),
+        KEEPFILTERS ( budget_targets[category] <> "Savings" )
+    )
+RETURN
+    MonthlyBudget * MonthCount
+
+// 6. Budget Variance
+// Format: Currency (USD), 2 decimal places
+// Positive = under budget. Negative = over budget.
+Budget Variance =
+IF (
+    ISBLANK ( [Total Budget] ),
+    BLANK (),
+    [Total Budget] - COALESCE ( [Total Expenses], 0 )
+)
+
+// 7. MoM Expenses %
+// Format: Percentage, 1 decimal place
+// Put Date[Month Start] on the axis or rows, or select exactly one full month.
+// Returns blank for January 2026 because the dataset has no earlier month.
+MoM Expenses % =
+VAR CurrentExpenses = [Total Expenses]
+VAR PreviousExpenses =
+    CALCULATE (
+        [Total Expenses],
+        PREVIOUSMONTH ( 'Date'[Date] )
+    )
+RETURN
+    IF (
+        HASONEVALUE ( 'Date'[Month Start] )
+            && NOT ( ISBLANK ( CurrentExpenses ) )
+            && NOT ( ISBLANK ( PreviousExpenses ) ),
+        DIVIDE ( CurrentExpenses - PreviousExpenses, PreviousExpenses )
+    )
+
+// 8. YTD Expenses
+// Format: Currency (USD), 2 decimal places
+YTD Expenses =
+TOTALYTD ( [Total Expenses], 'Date'[Date] )
+
+// 9. Top Category
+// Format: none
+// Returns all tied categories if two or more have the same highest spending.
+Top Category =
+VAR MaxExpenses =
+    MAXX ( VALUES ( transactions[category] ), [Total Expenses] )
+RETURN
+    IF (
+        NOT ( ISBLANK ( MaxExpenses ) ),
+        CONCATENATEX (
+            FILTER (
+                VALUES ( transactions[category] ),
+                [Total Expenses] = MaxExpenses
+            ),
+            transactions[category],
+            ", ",
+            transactions[category],
+            ASC
+        )
+    )
+
+// 10. Savings Transfers
+// Format: Currency (USD), 2 decimal places
+// These transfers are part of Net Savings. Do not add them to Net Savings again.
+Savings Transfers =
+VAR TransferAmount =
+    CALCULATE (
+        SUM ( transactions[amount] ),
+        KEEPFILTERS ( transactions[category] = "Savings" )
+    )
+RETURN
+    IF ( ISBLANK ( TransferAmount ), BLANK (), -TransferAmount )
