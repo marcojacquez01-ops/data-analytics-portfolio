@@ -10,6 +10,8 @@
 | 02 | ETF Market Analysis | Returns, volatility, and drawdowns for selected ETFs | Planned |
 | 03 | El Paso Open Data (SQL) | Cleaning and analyzing public city data with SQL | Planned |
 | 04 | Sales Case Study | Retail sales KPIs and trends | Planned |
+| 05 | [Auto Premiums vs. Collision Losses](05-auto-premiums-vs-losses/README.md) | State car insurance prices compared with collision losses | First look complete |
+| 06 | [SPY Dip Test](06-spy-dip-test/README.md) | What SPY did after big one-day drops | First test complete |
 
 ## How each project is structured
 
@@ -22,7 +24,8 @@ Each project lives in its own numbered folder.
 | `sql/` | SQL analysis |
 | `powerbi/` | Power BI report, measures, and build steps |
 | `screenshots/` | Dashboard images |
-| `linkedin_post.md` | LinkedIn post draft |
+| `charts/` | Python chart script (projects 05 and 06) |
+| `linkedin_post.md` or `x_post.md` | Social post draft |
 
 Project 1 uses only synthetic (fake) data. Each new project will document its own data source.
 
