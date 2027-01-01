@@ -2,7 +2,7 @@
 
 **All data in this project is synthetic (fake).** It was generated with Python for a fictional two-earner household. It does not describe Marco Jacquez or any real person.
 
-Status: Data, SQL, and Power BI build instructions are ready. The Power BI report has not been built yet.
+Status: Complete. The finished Power BI report is [`powerbi/personal_budget.pbix`](powerbi/personal_budget.pbix).
 
 ## Business question
 
@@ -72,7 +72,7 @@ A possible next step for this household is to set aside money earlier in the yea
 
 ## Screenshots
 
-[Screenshot placeholder: add `screenshots/overview.png` after building the Power BI dashboard.]
+![Personal Budget Dashboard in Power BI, built on synthetic 2026 data](screenshots/overview.png)
 
 ## How to reproduce
 
